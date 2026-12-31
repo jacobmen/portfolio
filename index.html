@@ -1,16 +1,12 @@
-<!DOCTYPE html>
-<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:fb="http://ogp.me/ns/fb#">
+<!doctype html>
+<html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1 shrink-to-fit=no" />
-    <meta name="title" content="Jacob Men's Portfolio" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="author" content="Jacob Men" />
-    <meta
-      name="description"
-      content="Portfolio"
-    />
+    <meta name="description" content="Portfolio" />
 
-    <title>Portfolio</title>
+    <title>Jacob Men's Portfolio</title>
 
     <link
       rel="stylesheet"
@@ -21,63 +17,60 @@
       href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.css"
     />
 
-    <link rel="stylesheet" href="./milligram.min.css" />
-    <link rel="stylesheet" href="https://milligram.io/styles/main.css" />
+    <link rel="stylesheet" href="./vendor/milligram.min.css" />
+    <link rel="stylesheet" href="./vendor/main.css" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
 
   <body>
-    <main class="wrapper">
-      <nav class="navigation">
-        <section class="container">
-          <a class="navigation-title">
-            <h1 class="title">Jacob Men's Portfolio</h1>
-          </a>
-          <ul class="navigation-list float-right">
-            <li class="navigation-item">
-              <a
-                class="navigation-link"
-                target="_blank"
-                href="https://github.com/jacobmen">
-                GitHub
-              </a>
-            <li class="navigation-item">
-              <a
-                class="navigation-link"
-                target="_blank"
-                href="https://www.linkedin.com/in/jacob-men/">
-                LinkedIn
-              </a>
-            <li class="navigation-item">
-              <a
-                class="navigation-link"
-                target="_blank"
-                href="assets/resume.pdf">
-                Resume
-              </a>
-            </li>
-            </li>
-          </ul>
-        </section>
+    <header class="navigation">
+      <nav class="container" aria-label="Primary">
+        <h1 class="title">
+          <a class="navigation-title" href="./">Jacob Men's Portfolio</a>
+        </h1>
+        <ul class="navigation-list">
+          <li class="navigation-item">
+            <a
+              class="navigation-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              href="https://github.com/jacobmen"
+            >
+              GitHub
+            </a>
+          </li>
+          <li class="navigation-item">
+            <a
+              class="navigation-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              href="https://www.linkedin.com/in/jacob-men/"
+            >
+              LinkedIn
+            </a>
+          </li>
+          <li class="navigation-item">
+            <a class="navigation-link" href="assets/resume.pdf"> Resume </a>
+          </li>
+        </ul>
       </nav>
+    </header>
 
+    <main class="wrapper">
       <section class="container" id="about">
         <h2 class="title">About</h2>
-        <h4>
-            Hi I'm Jacob, currently a SWE on DoorDash's Ads Engineering team.
-            Previously, I worked on Amazon Alexa's Echo Platform team.
-            <br>
-            <br>
-            Interests:
-            <ul>
-              <li>Backend Development</li>
-              <li>Kernel/U-Boot/FreeRTOS</li>
-              <li>Languages & Type Theory</li>
-              <li>Build Systems</li>
-            </ul>
-        </h4>
+        <p>
+          Hi I'm Jacob, currently a SWE on DoorDash's Ads Engineering team.
+          Previously, I worked on Amazon Alexa's Echo Platform team.
+        </p>
+        <p>Interests:</p>
+        <ul>
+          <li>Backend Development</li>
+          <li>Kernel/U-Boot/FreeRTOS</li>
+          <li>Languages & Type Theory</li>
+          <li>Build Systems</li>
+        </ul>
       </section>
     </main>
   </body>
 </html>
-

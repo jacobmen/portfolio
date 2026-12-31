@@ -1,1 +1,16 @@
-styles
+styles/*
+!styles/config/
+!styles/config/vocabularies/
+!styles/config/vocabularies/Portfolio/
+!styles/config/vocabularies/Portfolio/accept.txt
+
+# Devenv
+.devenv*
+devenv.local.nix
+devenv.local.yaml
+
+# direnv
+.direnv
+
+# pre-commit
+.pre-commit-config.yaml
